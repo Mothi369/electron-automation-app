@@ -1,0 +1,46 @@
+@use '../../../styles/abstract/mixins';
+@use '../../../styles/abstract/variables';
+
+.invoiceContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.invoice_block1 {
+  width: 100%;
+}
+
+.invoice_block2 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.CI_modal_container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 479px;
+  // height: 100%;
+  min-height: 643px;
+  max-height: auto;
+  border-radius: 10px;
+  background: #fff;
+  padding: 37px 30px 34px;
+  display: flex;
+  flex-direction: column;
+
+  @include mixins.tablet {
+    width: calc(100% - 30px);
+  }
+}
+
+.features_tab_buttons_user {
+  @include mixins.button_base(variables.$yellow-bg, black);
+  width: 200px;
+  height: 56px;
+  border-radius: 12px;
+  margin-left: auto;
+}

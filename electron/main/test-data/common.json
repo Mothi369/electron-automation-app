@@ -1,0 +1,66 @@
+{
+  "Values": {
+    "TRN": "xxxxxxxx",
+    "name": "xxxxxxxx",
+    "url": "url",
+    "land_url": "land_url"
+  },
+  "LocatorsPath": {
+    "captcha_element_id": "captcha_element_id",
+    "emailInputField_id": "emailInputField_id",
+    "passwordInputField_id": "passwordInputField_id",
+    "captchaInputField_id": "captchaInputField_id",
+    "loginButton_id": "loginButton_id",
+    "profileButton_xpath": "profileButton_xpath",
+    "tax_xpath": "tax_xpath",
+    "PopUp_Selector": "PopUp_Selector",
+    "PopUp_Accept": "PopUp_Accept",
+
+    "refresh_captcha_id": "refresh_captcha_id",
+    "loginProfile_xpath": "loginProfile_xpath",
+    "ramda_dropDown_id": "ramda_dropDown_id",
+    "check_box_xpath": "check_box_xpath",
+    "start_button_xpath": "start_button_xpath",
+    "tax_scroll": "tax_scroll",
+    "login_text_validation_id": "login_text_validation_id",
+    "Alert_Dialog_xpath": "Alert_Dialog_xpath",
+    "Alert_Accept_xpath": "Alert_Accept_xpath",
+    "TRN_validation_Xpath": "TRN_validation_Xpath"
+  },
+  "locators_ex": {
+    "EX_createNew_id": "Create New",
+
+    "tax_checkbox_id": "tax_checkbox_id",
+    "tax_Start_xpath": "tax_Start_xpath",
+    "tax_zone_id": "tax_zone_id",
+    "tax_zone_id2": "tax_zone_id2",
+    "tax_emirates_DropDown_id": "tax_emirates_DropDown_id",
+    "tax_date_id": "tax_date_id",
+    "tax_Port_DropDown_id": "tax_Port_DropDown_id",
+    "tax_emirates_list_id": "tax_emirates_list_id",
+    "tax_port_list_id": "tax_port_list_id",
+    "tax_ntaxt_xpath": "tax_ntaxt_xpath",
+    "tax_download_id": "tax_download_id",
+    "tax_upload_id": "tax_upload_id",
+    "tax_validate_id": "tax_validate_id",
+    "tax_validate_xpath": "tax_validate_xpath",
+    "tax_cons_date_id": "tax_cons_date_id",
+    "tax_taxport_date_id": "tax_taxport_date_id",
+    "tax_period_Dropdown_id": "tax_period_Dropdown_id",
+    "tax_period_list_id": "tax_period_list_id",
+
+    "_comment": "Below are the Designated zone validation xpaths",
+    "nameOfthe_dz_value": "nameOfthe_dz_value",
+    "nameOfthe_dz_arbic_value": "nameOfthe_dz_arbic_value",
+    "warehouse_regist_number": "warehouse_regist_number",
+    "nameof_warehouse_keeper_value": "nameof_warehouse_keeper_value",
+    "nameof_warehouse_keeper_arbic_value": "nameof_warehouse_keeper_arbic_value",
+
+    "_comment2": "Below are the destination Designated zone validation xpaths",
+    "nameOfthe_dest_dz_value": "nameOfthe_dest_dz_value",
+    "nameOfthe_dest_dz_arbic_value": "nameOfthe_dest_dz_arbic_value",
+    "warehouse_dest_regist_number": "warehouse_dest_regist_number",
+    "nameof_dest_warehouse_keeper_value": "nameof_dest_warehouse_keeper_value",
+    "nameof_dest_warehouse_keeper_arbic_value": "nameof_dest_warehouse_keeper_arbic_value"
+  }
+}

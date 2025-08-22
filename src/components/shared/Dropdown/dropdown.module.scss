@@ -1,0 +1,56 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.dd_container {
+  width: 100%;
+
+  .dd_input {
+    width: 100%;
+    font-size: variables.$font-sm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #100c00;
+
+    svg {
+      color: #100c00;
+    }
+
+    &:disabled {
+      filter: opacity(0.6);
+      user-select: none;
+      cursor: not-allowed;
+    }
+  }
+
+  .dd_input_open {
+    > svg {
+      rotate: 180deg;
+    }
+  }
+}
+
+.dd_menu_c {
+  display: flex;
+  flex-direction: column;
+  grid-area: 5px;
+  width: 311px;
+  font-size: variables.$font-sm;
+  padding: 0 10px;
+
+  > button {
+    padding: 10px 0;
+
+    &:not(:last-child) {
+      border-bottom: 1px solid lightgray;
+    }
+
+    &:hover {
+      background-color: hsla(45, 0%, 90%, 0.3);
+    }
+  }
+  .dd_item_button_active {
+    border-radius: 12px;
+    background-color: hsla(45, 0%, 90%, 0.7);
+  }
+}

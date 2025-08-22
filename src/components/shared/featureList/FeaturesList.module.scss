@@ -1,0 +1,135 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.invoiceFunctions_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 65px;
+
+  @include mixins.tablet {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+.invoiceFunctions_section1 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.invoice_search_form {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.invoice_search_input {
+  display: flex;
+  width: 360px;
+  height: 48px;
+  padding: 0px 141px 0px 22px;
+  align-items: center;
+  gap: 10px;
+  color: black;
+  border-radius: 12px;
+  border: 1px solid #e8e9ee;
+  background: #f9fafc;
+  box-shadow: 0px 14px 54px 0px rgba(0, 0, 0, 0.03);
+}
+.invoice_search_button {
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #1e1c29;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.invoice_filter_block {
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  @include mixins.button_base(white, black);
+  border: 1px solid #1e1c29;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.invoiceFunctions_section2 {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-left: auto;
+
+  @include mixins.tablet {
+    gap: 10px;
+    margin: 0;
+  }
+}
+
+.invoice_from_datePicker,
+.invoice_to_datePicker {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  @include mixins.tablet {
+    gap: 10px;
+  }
+}
+.invoice_datePicker_name {
+  color: black;
+  font-size: variables.$font-sm;
+  font-weight: 700;
+
+  @include mixins.tablet {
+    flex-shrink: 0;
+  }
+}
+
+.invoice_datePicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px;
+  width: 186px;
+  border: 1px solid rgba(30, 28, 41, 0.44);
+  background: #fff;
+  padding: 12px;
+  box-shadow: 0px 14px 54px 0px rgba(0, 0, 0, 0.03);
+
+  @include mixins.tablet {
+    width: 100%;
+  }
+}
+
+/* Date picker */
+.customDatePicker {
+  border: none;
+  width: 100%;
+  color: black;
+
+  &:focus {
+    outline: none;
+    border: none;
+  }
+}
+
+.option_menu_item {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  @include mixins.button_base(white, black);
+  border-radius: 0;
+  gap: 10px;
+  width: 186px;
+  padding: 10px;
+  height: 35px;
+  font-size: variables.$font-sm;
+  font-weight: 400;
+}

@@ -1,0 +1,7 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.pagging_ui_container {
+  display: flex;
+  justify-content: flex-end;
+}

@@ -1,0 +1,368 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+// side normal user portal
+.SB_container {
+  width: 220px;
+  background-color: #fcfcfc;
+  border-right: 0.5px solid #dee4eb;
+  padding: 15% 50px 50px 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  height: 100%;
+
+  @include mixins.tablet {
+    width: 100%;
+  }
+}
+
+// side collapsed user portal
+.SB_container_collapsed {
+  padding: 36px 13px;
+  width: 98px;
+}
+
+.SB_vat_container {
+  width: 276px;
+  background-color: #fcfcfc;
+  border-right: 0.5px solid #dee4eb;
+  padding: 65px 45px 65px 15%;
+  display: flex;
+  flex-direction: column;
+  gap: 160px;
+  height: 100%;
+}
+
+.SB_vat_container:hover {
+  width: 420px;
+
+  .vat_sideBarLink {
+    width: 320px;
+  }
+}
+
+// collapsed vat------------------
+.SB_vat_container_collapsed {
+  padding: 36px 13px;
+  width: 98px;
+
+  &:hover {
+    width: 98px;
+
+    .vat_sideBarLink {
+      width: 100%;
+    }
+  }
+}
+
+.vat_sideBarLink {
+  width: 178px;
+  padding: 10px;
+  border-radius: 8px;
+  color: #1e1c29;
+  p {
+    width: 100%;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  &:hover {
+    color: black;
+  }
+}
+
+.vat_sideBarLink_c {
+  width: 100%;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 42px;
+
+  p {
+    display: none;
+  }
+
+  > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.SB_section1 {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+}
+
+.SB_organizationProfile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 180px;
+  img{
+    max-width: 100%;
+  }
+
+  @include mixins.tablet {
+    justify-content: center;
+  }
+}
+.SB_organizationImageBlock {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: #d9d9d9;
+}
+
+.SB_organizationName {
+  color: #1e1c29;
+  text-align: center;
+  font-family: "Averta CY W01";
+  font-size: variables.$font-m;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.SB_tabItemsSection {
+  display: flex;
+  flex-direction: column; 
+ 
+}
+
+.SB_tabItemsBlock1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+// collapsed ----------------
+.SB_tabItemsBlock1_c {
+  > p {
+    padding: 0;
+  }
+}
+
+.SB_tabItemsBlock1_c_dash {
+  position: relative;
+
+  &::after {
+    content: "";
+    width: 20px;
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 3px solid hsla(219, 29%, 53%, 0.302);
+    border-radius: 12px;
+  }
+
+  > p {
+    display: none;
+  }
+}
+
+.SB_generateItems {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+ 
+}
+
+.SB_generateItemHeader {
+  color: #626069;
+  font-size: variables.$font-xsm;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0 15px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.SB_generateTabItem {
+  text-decoration: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.SB_tabItemName {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 15px;
+  font-weight: 700;
+}
+.SB_tabItemsBlock2 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.SB_preferenceItemHeader {
+  color: var(--10, #a5b3cd);
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: uppercase;
+  padding: 0px 15px;
+}
+.SB_preferenceTabItem {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.SB_profileName {
+  color: #1e1c29;
+  font-size: variables.$font-medium;
+  font-weight: 700;
+}
+
+.SB_Section2 {
+  border-top: 0.25px solid #626069;
+  display: flex;
+  padding-top: 10px;
+  flex-direction: column;
+  gap: 0;
+  margin-top: auto;
+}
+
+// collapsed ------------------
+.SB_Section2_c {
+  button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    > p {
+      display: none;
+    }
+  }
+}
+
+.SB_logoutSection {
+  display: flex;
+  width: 100%;
+  gap: 18px;
+  height: 45px;
+  align-items: center;
+  padding: 0px 10px;
+  color: #1e1c29;
+}
+
+.SB_logoutName {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.78);
+  font-size: variables.$font-medium;
+  font-weight: 700;
+}
+
+.sideBarLink {
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #1e1c29;
+  width: 178px;
+
+  p {
+    width: 100%;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  &:hover {
+    color: black;
+  }
+
+  @include mixins.tablet {
+    width: 100%;
+  }
+}
+
+// collapsed -----------------
+.sideBarLink_c {
+  width: 100%;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 42px;
+
+  p {
+    display: none;
+  }
+
+  > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.linkIsActive {
+  font-weight: 700;
+  background-color: variables.$yellow-bg;
+}
+
+.sb_toggle_side_button {
+  position: fixed;
+  top: 50%;
+  left: 250px;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include mixins.button_base(white, black);
+  z-index: 10;
+  width: 13px;
+  height: 35px;
+
+  @include mixins.tablet {
+    display: none;
+  }
+}
+
+// collapsed --------------
+
+.sb_toggle_side_button_collapsed {
+  left: 115px;
+  transform: translateY(0%);
+  rotate: 180deg;
+}
+
+.SB_vat_container:hover .sb_toggle_side_button_vat {
+  left: 394px;
+}
+
+.sb_toggle_side_button_collapsed_vat {
+  left: 125px;
+  transform: translateY(0%);
+  rotate: 180deg;
+}
+.SB_vat_container:hover .sb_toggle_side_button_collapsed_vat {
+  @extend .sb_toggle_side_button_collapsed_vat;
+}
+
+.uP_sideBar_mobile_handle {
+  width: 45px;
+  height: 45px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include mixins.button_base(white, black);
+  display: none;
+  margin-left: auto;
+  margin-right: 20px;
+  border: 1px solid gray;
+
+  @include mixins.tablet {
+    display: block;
+  }
+}

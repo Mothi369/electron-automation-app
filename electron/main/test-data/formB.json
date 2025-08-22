@@ -1,0 +1,18 @@
+{
+  "EntryValues": {
+    "formB_Description": "xxxxxxxx",
+    "formB_zone_number": "xxxxxxxx",
+    "formB_emirates": "xxxxxxxx",
+    "formB_port": "xxxxxxxx",
+    "formB_date": "18/02/2025",
+    "formB_filePath": "formBData/file.xlsx",
+    "file_url": "file_url.xlsx",
+    "formB_url": "formB_url"
+  },
+  "locators_formB": {
+    "formB_container_id": "formB_container_id",
+    "formB_title_id": "formB_title_id",
+    "formB_description_id": "formB_description_id",
+    "formB_import_id": "formB_import_id"
+  }
+}

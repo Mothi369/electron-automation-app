@@ -1,0 +1,45 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.search_container {
+  display: flex;
+  gap: 16px;
+
+  .search_input {
+    @include mixins.input_base;
+    display: flex;
+    width: 100%;
+    max-width: 373px;
+    height: 48px;
+    padding: 0px 141px 0px 22px;
+    align-items: center;
+    gap: 10px;
+    color: black;
+  }
+
+  .search_input::placeholder{
+    color: #100C00;
+font-family: "Averta CY W01";
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+  }
+
+  .search_input_s {
+    max-width: 360px;
+  }
+
+  button {
+    @include mixins.button_base(black, white);
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    background: #1e1c29;
+    flex-shrink: 0;
+
+  }
+}

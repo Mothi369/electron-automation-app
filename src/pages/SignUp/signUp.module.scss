@@ -1,0 +1,108 @@
+@use "../../styles/abstract/variables";
+@use "../../styles/abstract/mixins";
+
+.sign_up_page_section {
+  @include mixins.flex_container(center, center, 0px, column);
+  user-select: none;
+  font-weight: 400;
+  color: #4d4d4d;
+  padding: 13.89% 25%;
+
+  > h1 {
+    text-align: center;
+    font-weight: 700;
+    font-size: variables.$font-xl;
+    color: #344767;
+    margin-bottom: 2.53%;
+  }
+  > p {
+    margin-bottom: 10.683%;
+    font-size: variables.$font-medium;
+    color: #626069;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+  }
+
+  @include mixins.tablet {
+    padding: 13.89% 10%;
+  }
+}
+
+.signup_input_field {
+  @include mixins.flex_container(center, space-between, 0px, row);
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid #c7c7c7;
+}
+.signup_show_hide_btn {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.sign_up_form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 407px;
+  margin-bottom: 17.71%;
+
+  input {
+    @include mixins.input_base;
+    height: 100%;
+    border: none;
+  }
+
+  .s_input_container {
+    width: 100%;
+    margin-bottom: 3.89%;
+  }
+
+  .s_button_container {
+    width: 100%;
+
+    > button {
+      width: 100%;
+      @include mixins.button_base(variables.$yellow-bg, black);
+      padding: 16px;
+      height: 53px;
+    }
+  }
+}
+
+%link {
+  color: #7a797d;
+  font-weight: 700;
+  font-family: variables.$font-medium;
+}
+
+.sign_up_form_actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 17.5%;
+
+  .sign_up_form_actions_i {
+    display: flex;
+    flex-direction: column;
+    font-size: variables.$font-medium;
+    gap: 14px;
+  }
+}
+
+.sign_up_sso_section {
+  width: 100%;
+  margin-bottom: 34px;
+}
+
+.sign_up_page_footer {
+  display: flex;
+  font-size: variables.$font-sm;
+  gap: 6px;
+
+  a {
+    @extend %link;
+    color: #344767;
+  }
+}

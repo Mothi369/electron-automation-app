@@ -1,0 +1,115 @@
+@use "../../../styles/abstract/variables";
+@use "../../../styles/abstract/mixins";
+
+.auth_layout_container {
+  display: flex;
+  width: 100%;
+  background: white;
+
+  @include mixins.tablet {
+    flex-direction: column;
+  }
+}
+
+.sub_heading {
+  z-index: 100;
+  position: absolute;
+  color: #fff;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  top: 250px;
+  left: 40px;
+  width: 322px;
+  font-family: "Averta Demo PE Cutted Demo";
+  word-spacing: 10px;
+}
+
+.small_heading {
+  z-index: 100;
+  position: absolute;
+  color: #fff;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  top: 400px;
+  left: 40px;
+  width: 322px;
+  font-family: "Averta Demo PE Cutted Demo";
+  word-spacing: 10px;
+}
+
+.heading {
+  z-index: 100;
+  position: absolute;
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  color: white;
+  top: 150px;
+  left: 40px;
+  width: 213px;
+}
+
+.auth_hero {
+  flex: 1;
+  height: 100vh;
+  position: relative;
+
+  .auth_hero_fixed {
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    flex-shrink: 0;
+    img {
+      height: 100%;
+    }
+  }
+
+  @include mixins.tablet {
+    display: flex;
+    align-items: center;
+    .auth_hero_fixed {
+      width: 100%;
+      position: relative;
+
+      > img {
+        width: 300px;
+      }
+    }
+  }
+}
+
+.login_image {
+  fill: linear-gradient(
+    137deg,
+    rgba(254, 199, 5, 0.95) 4.74%,
+    rgba(254, 225, 3, 0.95) 77.88%
+  );
+}
+
+.root_image {
+  fill: rgba(254, 199, 5, 0.2);
+}
+
+.bottom_image {
+  position: absolute;
+  left: 40px;
+  bottom: 60px;
+  z-index: 100;
+}
+
+.auth_layout_outlet {
+  flex: 1;
+  @include mixins.tablet {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

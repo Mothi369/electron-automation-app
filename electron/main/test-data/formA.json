@@ -1,0 +1,17 @@
+{
+  "EntryValues": {
+    "formA_emirates": "xxxxxxxx",
+    "formA_Description": "xxxxxxxx",
+    "formA_zone_number": "xxxxxxxx",
+    "formA_date": "18/02/2025",
+    "formA_filePath": "formAData/file.xlsx",
+    "file_url": "file_url.xlsx",
+    "formA_url": "formA_url"
+  },
+  "locators_formA": {
+    "formA_container_id": "formA_container_id",
+    "formA_title_id": "formA_title_id",
+    "formA_description_id": "formA_description_id",
+    "formA_DZ_id": "formA_DZ_id"
+  }
+}

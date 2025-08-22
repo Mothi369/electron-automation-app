@@ -1,0 +1,37 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.sfc_files_container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 250px;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  .sfc_file_item {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid lightgray;
+    padding: 10px 15px;
+    flex-shrink: 0;
+    border-radius: 10px;
+
+    > p {
+      width: 100%;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    > button {
+      width: max-content;
+      padding: 5px;
+      @include mixins.button_base(white, black);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+    }
+  }
+}

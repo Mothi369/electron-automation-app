@@ -1,0 +1,17 @@
+{
+  "EntryValues": {
+    "formC_date": "18/02/2025",
+    "formC_emirates": "xxxxxxxx",
+    "formC_port": "xxxxxxxx",
+    "formC_Description": "xxxxxxxx",
+    "formC_filePath": "formCData/file.xlsx",
+    "file_url": "file_url.xlsx",
+    "formC_url": "formC_url"
+  },
+  "locators_formC": {
+    "formC_container_id": "formC_container_id",
+    "formC_title_id": "formC_title_id",
+    "formC_description_id": "formC_description_id",
+    "formC_reim_id": "formC_reim_id"
+  }
+}

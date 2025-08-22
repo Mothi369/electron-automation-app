@@ -1,0 +1,99 @@
+@use "../..//styles/abstract/mixins";
+
+.userPortalLayout_container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: white;
+  min-height: 100vh;
+  @include mixins.tablet {
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: auto;
+  }
+}
+
+.userPortalLayout_sideBar {
+  width: 20%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background-color: white;
+  scrollbar-color: #e9eaec white;
+  scrollbar-width: thin;
+
+  @include mixins.tablet {
+    width: 100%;
+    flex-shrink: 0;
+    flex-direction: 1;
+    height: 100vh;
+    z-index: 999;
+  }
+}
+
+.vatPortalLayout_sideBar {
+  width: max-content;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-y: auto;
+  background-color: white;
+}
+
+.userPortalLayout_sideBar_fixed {
+  height: 100%;
+  /*  min-height: 100px; */
+
+  @include mixins.tablet {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.vatPortalLayout_sideBar_fixed {
+  height: 100%;
+  min-height: 1600px;
+}
+
+.userPortalLayout_outlet {
+  width: 100%;
+  /*  max-width: 1440px; */
+  padding: 2.741% 2.53% 2% 25%;
+
+  @include mixins.tablet {
+    padding: 30px 20px 30px 600px;
+  }
+}
+
+.userPortalLayout_outlet_collapsed {
+  padding: 2.741% 2.741% 2.741% 15%;
+}
+
+.vatLayout_outlet {
+  width: 100%;
+  padding: 2.741% 2.53% 2.741% 300px;
+}
+
+.uP_sideBar_mobile_handle {
+  width: 45px;
+  height: 45px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include mixins.button_base(white, black);
+  display: none;
+  margin-left: auto;
+  margin-right: 20px;
+  border: 1px solid gray;
+
+  @include mixins.tablet {
+    display: block;
+  }
+}

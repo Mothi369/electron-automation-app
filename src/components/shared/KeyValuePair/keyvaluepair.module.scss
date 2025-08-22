@@ -1,0 +1,39 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.flex_container {
+  @include mixins.flex_container(flex-start, flex-start, 0.5rem, row);
+  margin: 0.5rem 0;
+}
+
+.key {
+  margin-right: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  @include mixins.mobile {
+    font-size: 0.9rem;
+  }
+}
+
+.value {
+  margin-left: 10px;
+  text-wrap: wrap;
+
+  @include mixins.mobile {
+    font-size: 0.9rem;
+  }
+}
+
+.link {
+  margin-left: 10px;
+}
+
+.email {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.color {
+  color: #2a70f1;
+}

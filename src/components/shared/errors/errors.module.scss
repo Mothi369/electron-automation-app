@@ -1,0 +1,54 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.input_error {
+  font-size: variables.$font-sm;
+  display: flex;
+  justify-content: left;
+  align-items: flex-end;
+  gap: 8px;
+  color: crimson;
+  width: 100%;
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  span {
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}
+
+.input_error_scroll {
+  &:hover {
+    span {
+      cursor: wait;
+      overflow: visible;
+      text-overflow: unset;
+      animation: marquee 8s linear infinite;
+    }
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

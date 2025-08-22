@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "businessName": "Coca-Cola",
+    "productCategory": "Carbonated Drinks",
+    "productName": "Coca-Cola Classic"
+  },
+  {
+    "id": 2,
+    "businessName": "Nestlé",
+    "productCategory": "Bottled Water",
+    "productName": "Poland Spring"
+  },
+  {
+    "id": 3,
+    "businessName": "Heineken",
+    "productCategory": "Alcoholic Beverages",
+    "productName": "Heineken Lager"
+  },
+  {
+    "id": 4,
+    "businessName": "Red Bull",
+    "productCategory": "Energy Drinks",
+    "productName": "Red Bull Original"
+  },
+  {
+    "id": 5,
+    "businessName": "Sprite",
+    "productCategory": "Carbonated Drinks",
+    "productName": "Sprite Zero"
+  },
+  {
+    "id": 6,
+    "businessName": "Tropicana",
+    "productCategory": "Juices",
+    "productName": "Tropicana Pure Premium"
+  },
+  {
+    "id": 7,
+    "businessName": "Monster",
+    "productCategory": "Energy Drinks",
+    "productName": "Monster Energy Green"
+  },
+  {
+    "id": 8,
+    "businessName": "Dr Pepper",
+    "productCategory": "Carbonated Drinks",
+    "productName": "Dr Pepper Original"
+  },
+  {
+    "id": 9,
+    "businessName": "Gatorade",
+    "productCategory": "Sports Drinks",
+    "productName": "Gatorade Thirst Quencher"
+  },
+  {
+    "id": 10,
+    "businessName": "Fanta",
+    "productCategory": "Carbonated Drinks",
+    "productName": "Fanta Orange"
+  }
+]

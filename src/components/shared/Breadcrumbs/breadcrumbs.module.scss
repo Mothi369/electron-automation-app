@@ -1,0 +1,20 @@
+@use "../../../styles/abstract/mixins";
+@use "../../../styles/abstract/variables";
+
+.breadcrumbs_container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  a {
+    font-size: variables.$font-sm;
+    color: #707eae;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  @include mixins.tablet {
+    flex-wrap: wrap;
+  }
+}

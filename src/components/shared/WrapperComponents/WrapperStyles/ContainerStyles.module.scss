@@ -1,0 +1,63 @@
+@use "../../../../styles/abstract/mixins";
+@use "../../../../styles/abstract/variables";
+
+.tabulatedDashboardContainer {
+  // parent container for block 1 & 2
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.navbarContainer_block1 {
+  //headerNav comp uses this style
+  width: 100%;
+}
+
+.tableContainer_block2 {
+  // featureList + skeleton = table using this
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.table_header {
+  display: flex;
+  height: 44px;
+  width: 100%;
+  border-radius: 4px;
+  background-color: variables.$yellow-bg;
+  align-items: center;
+  h4 {
+    font-weight: 400;
+    font-size: font-m;
+    margin-left: 10px;
+
+    @include mixins.tablet {
+      font-size: medium;
+    }
+
+    @include mixins.mobile {
+      font-size: small;
+    }
+  }
+}
+
+.CI_modal_container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 479px;
+  // height: 100%;
+  min-height: 643px;
+  max-height: auto;
+  border-radius: 10px;
+  background: #fff;
+  padding: 37px 30px 34px;
+  display: flex;
+  flex-direction: column;
+
+  @include mixins.tablet {
+    width: calc(100% - 30px);
+  }
+}
